@@ -9,7 +9,10 @@ from threat_intel_engine import generate_threat_bulletin, get_initial_bulletins,
 from supabase import create_client
 from dotenv import load_dotenv
 import os
+from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+
+app = FastAPI()
 
 app.add_middleware(
     CORSMiddleware,
