@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+sqlalchemy
+
+python-jose
+passlib
+bcrypt
+websockets
+python-dotenv
+numpy
+scipy
+librosa
+soundfile
+opencv-python-headless
